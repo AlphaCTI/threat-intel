@@ -8,7 +8,7 @@ All content is **TLP:CLEAR**. Use it freely, and credit AlphaCTI where you repub
 
 | Folder | Threat | Latest update |
 | --- | --- | --- |
-| [nemesiis-cve-2026-142748](nemesiis-cve-2026-142748/) | NemesIIS, ASP.NET cookieless-segment code injection on IIS (CVE-2026-142748) | 13 December 2026 |
+| [nemesiis-cve-2026-142748](nemesiis-cve-2026-142748/) | NemesIIS, ASP.NET cookieless-segment code injection on IIS (CVE-2026-142748) | 16 December 2026 |
 
 ## How to use this repository
 
